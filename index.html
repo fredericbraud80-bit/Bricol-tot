@@ -54,7 +54,8 @@
         <button class="filter-button is-active" type="button" data-filter="interieur" aria-pressed="true">Intérieur</button>
         <button class="filter-button" type="button" data-filter="reparation" aria-pressed="false">Réparations</button>
         <button class="filter-button" type="button" data-filter="exterieur" aria-pressed="false">Extérieur</button>
-        <button class="filter-button" type="button" data-filter="tout" aria-pressed="false">Tout voir <span>18</span></button>
+        <button class="filter-button" type="button" data-filter="espaces-verts" aria-pressed="false">Espaces verts</button>
+        <button class="filter-button" type="button" data-filter="tout" aria-pressed="false">Tout voir <span>22</span></button>
       </div>
       <div class="gallery-grid">
         <article class="gallery-card gallery-card-large" data-category="reparation"><img src="images/Volets Avant.jpeg" alt="Volet en bois avant sa rénovation" loading="lazy"><div class="gallery-caption"><span>Réparation · Avant</span><h3>Rénovation de volets</h3></div></article>
@@ -69,12 +70,16 @@
         <article class="gallery-card" data-category="interieur"><img src="images/Murs pendant.jpeg" alt="Isolation et préparation des murs intérieurs en cours" loading="lazy"><div class="gallery-caption"><span>Intérieur · Pendant</span><h3>Habillage mural en bois</h3></div></article>
         <article class="gallery-card" data-category="interieur"><img src="images/Murs après.jpeg" alt="Intérieur terminé avec un habillage mural en bois" loading="lazy"><div class="gallery-caption"><span>Intérieur · Après</span><h3>Habillage mural en bois</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Murs après 2.jpeg" alt="Application d’une finition sur un bardage extérieur en bois" loading="lazy"><div class="gallery-caption"><span>Extérieur · Pendant</span><h3>Entretien du bardage en bois</h3></div></article>
-        <article class="gallery-card" data-category="interieur"><img src="images/Vernis 1.jpeg" alt="Finition d’un cadre en bois à l’intérieur" loading="lazy"><div class="gallery-caption"><span>Intérieur · Finition</span><h3>Vernis et finitions bois</h3></div></article>
+        <article class="gallery-card" data-category="exterieur"><img src="images/Vernis 1.jpeg" alt="Rénovation facades bois" loading="lazy"><div class="gallery-caption"><span>Extérieur · Finition</span><h3>Vernis et finitions bois</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Vernis 2.jpeg" alt="Application d’une protection sur le bardage en bois d’un chalet" loading="lazy"><div class="gallery-caption"><span>Extérieur · Pendant</span><h3>Protection du bardage en bois</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Vernis 3.jpeg" alt="Ponçage et finition d’une rambarde de terrasse" loading="lazy"><div class="gallery-caption"><span>Extérieur · Pendant</span><h3>Rénovation d’une rambarde</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Escalier Extérieur réfexion.jpeg" alt="Réfection d’un escalier extérieur en cours" loading="lazy"><div class="gallery-caption"><span>Extérieur · Pendant</span><h3>Réfection d’un escalier extérieur</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Escalier Extérieur.jpeg" alt="Escalier extérieur aménagé dans un jardin" loading="lazy"><div class="gallery-caption"><span>Extérieur · Réalisation</span><h3>Aménagement d’un escalier extérieur</h3></div></article>
         <article class="gallery-card" data-category="exterieur"><img src="images/Pose et vernis terasse.jpeg" alt="Terrasse en bois posée et protégée" loading="lazy"><div class="gallery-caption"><span>Extérieur · Réalisation</span><h3>Pose et vernissage d’une terrasse</h3></div></article>
+        <article class="gallery-card" data-category="espaces-verts"><img src="images/Espaces verts 1.jpeg" alt="Pelouse et arbres entretenus dans un jardin" loading="lazy"><div class="gallery-caption"><span>Espaces verts</span><h3>Entretien du jardin</h3></div></article>
+        <article class="gallery-card" data-category="espaces-verts"><img src="images/Espaces verts 2.jpeg" alt="Grand saule dans un espace vert arboré" loading="lazy"><div class="gallery-caption"><span>Espaces verts</span><h3>Entretien des arbres</h3></div></article>
+        <article class="gallery-card" data-category="espaces-verts"><img src="images/Espaces verts 3.jpeg" alt="Arbre élagué dans un jardin" loading="lazy"><div class="gallery-caption"><span>Espaces verts</span><h3>Élagage d’un arbre</h3></div></article>
+        <article class="gallery-card" data-category="espaces-verts"><img src="images/Espaces verts 4.jpeg" alt="Rosier grimpant fleuri le long d’une façade" loading="lazy"><div class="gallery-caption"><span>Espaces verts</span><h3>Entretien des plantations</h3></div></article>
       </div>
     </section>
 
@@ -105,6 +110,12 @@
     <p>Les petits travaux, bien faits. <span>© <span id="current-year"></span> BRICOL-TOT</span></p>
     <button class="legal-trigger" type="button" aria-haspopup="dialog" aria-controls="legal-modal">Mentions légales</button>
   </footer>
+
+  <dialog class="lightbox" id="gallery-lightbox" aria-label="Photo agrandie">
+    <button class="lightbox-close" type="button" aria-label="Fermer la photo agrandie">×</button>
+    <img class="lightbox-image" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </dialog>
 
   <dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-title">
     <div class="modal-header"><div><p class="eyebrow">Informations légales</p><h2 id="legal-title">Mentions légales</h2></div><button class="modal-close" type="button" aria-label="Fermer les mentions légales">×</button></div>
