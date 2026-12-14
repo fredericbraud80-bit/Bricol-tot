@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/brfr7541/bricoltot.fr/
+    - /bin/cp -R * $DEPLOYPATH
