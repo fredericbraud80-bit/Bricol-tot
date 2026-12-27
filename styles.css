@@ -49,7 +49,9 @@ h1 span { font-family: inherit; font-weight: inherit; font-style: normal; letter
 .check { color: var(--green); font-size: 14px; }
 .note-divider { width: 1px; height: 14px; margin: 0 4px; background: #c9c8bf; }
 .hero-visual { position: relative; height: 425px; align-self: center; margin-left: 1%; }
-.hero-visual > img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+.hero-carousel { position: absolute; inset: 0; border-radius: 4px; overflow: hidden; }
+.hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
+.hero-slide.is-active { opacity: 1; }
 .hero-visual::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.2)); content: ""; pointer-events: none; }
 .image-label { position: absolute; z-index: 1; bottom: 20px; left: 20px; display: flex; align-items: center; gap: 12px; color: white; font-size: 13px; font-weight: 700; }
 .image-label small { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; opacity: .8; }
